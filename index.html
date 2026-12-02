@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="UV Connect: espacio académico independiente para compartir recursos y descubrir rutas de oportunidades universitarias.">
+    <meta name="theme-color" content="#102b52">
+    <title>UV Connect | Comunidad académica</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="navbar">
+        <a class="logo" href="#inicio" aria-label="UV Connect, inicio"><span>UV</span> Connect</a>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Abrir menú" aria-expanded="false">☰</button>
+        <nav id="mainNav" aria-label="Navegación principal">
+            <a href="#inicio">Inicio</a>
+            <a href="#biblioteca">Recursos</a>
+            <a href="#oportunidades">Oportunidades</a>
+            <a href="#publicar">Compartir material</a>
+        </nav>
+        <a class="nav-cta" href="#publicar">Publicar recurso</a>
+    </header>
+
+    <main>
+        <section class="hero" id="inicio">
+            <div class="hero-content">
+                <span class="eyebrow hero-eyebrow">COMUNIDAD ACADÉMICA</span>
+                <h1>Conecta. Aprende.<br><span>Crece.</span></h1>
+                <p>Un espacio independiente para compartir materiales de estudio, encontrar recursos útiles y conocer distintas rutas de desarrollo académico.</p>
+                <div class="hero-actions">
+                    <a href="#biblioteca" class="button button-light">Explorar recursos <span aria-hidden="true">→</span></a>
+                    <a href="#oportunidades" class="button button-outline">Ver oportunidades</a>
+                </div>
+                <p class="hero-note">Un proyecto académico independiente, creado para la comunidad estudiantil.</p>
+            </div>
+            <div class="hero-art" aria-hidden="true">
+                <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+                <div class="book-card"><span>UV</span><strong>Aprendizaje<br>compartido</strong><small>IDEAS QUE CONECTAN</small></div>
+                <div class="floating-chip chip-one">📚 Recursos</div>
+                <div class="floating-chip chip-two">✦ Comunidad</div>
+            </div>
+        </section>
+
+        <section class="features section-wrap">
+            <div class="section-heading">
+                <span class="eyebrow">UN ESPACIO PARA CRECER</span>
+                <h2>Tu comunidad, más conectada</h2>
+                <p>Herramientas sencillas para compartir conocimiento y explorar posibilidades.</p>
+            </div>
+            <div class="feature-grid">
+                <article class="feature-card"><div class="feature-icon">📚</div><h3>Recursos académicos</h3><p>Consulta apuntes, guías, ejercicios y documentos compartidos por estudiantes.</p><a href="#biblioteca">Explorar biblioteca <span>→</span></a></article>
+                <article class="feature-card"><div class="feature-icon">🧭</div><h3>Oportunidades</h3><p>Conoce rutas para buscar prácticas, servicio social, becas y proyectos académicos.</p><a href="#oportunidades">Conocer opciones <span>→</span></a></article>
+                <article class="feature-card"><div class="feature-icon">🤝</div><h3>Comunidad</h3><p>Participa compartiendo materiales que puedan apoyar el aprendizaje de otras personas.</p><a href="#publicar">Compartir material <span>→</span></a></article>
+            </div>
+        </section>
+
+        <section class="library section-wrap" id="biblioteca">
+            <div class="section-heading">
+                <span class="eyebrow">BIBLIOTECA COLABORATIVA</span>
+                <h2>Explora recursos académicos</h2>
+                <p>Busca por nombre, tema o descripción y filtra por carrera.</p>
+            </div>
+            <div class="search-panel">
+                <label class="search-field"><span aria-hidden="true">⌕</span><input type="search" id="searchInput" placeholder="Buscar apuntes, materias o documentos..." aria-label="Buscar recursos"></label>
+                <label class="filter-field"><span>Carrera</span><select id="careerFilter" aria-label="Filtrar por carrera">
+                    <option value="all">Todas las carreras</option>
+                    <option value="sistemas">Ingeniería en Sistemas</option>
+                    <option value="administracion">Administración</option>
+                    <option value="derecho">Derecho</option>
+                </select></label>
+            </div>
+            <div class="library-status" id="libraryStatus" aria-live="polite">Conectando con la biblioteca…</div>
+            <div class="resource-grid" id="resourceGrid"></div>
+            <p id="noResults" class="no-results" hidden>No hay recursos que coincidan con tu búsqueda. Prueba con otro término o filtro.</p>
+        </section>
+
+        <section class="opportunities section-wrap" id="oportunidades">
+            <div class="section-heading">
+                <span class="eyebrow">SIGUIENTE PASO</span>
+                <h2>Explora nuevas oportunidades</h2>
+                <p>Estas son algunas rutas que puedes investigar desde tu facultad y los canales institucionales correspondientes.</p>
+            </div>
+            <div class="opportunity-grid">
+                <article class="opportunity-card"><div class="opportunity-icon">💼</div><span class="opportunity-label">EXPERIENCIA PROFESIONAL</span><h3>Prácticas profesionales</h3><p>Pregunta en tu coordinación académica por convenios, requisitos, periodos de registro y empresas receptoras.</p><details><summary>¿Qué conviene revisar?</summary><p>Requisitos de créditos, documentación, fechas de convocatoria, duración y persona responsable de seguimiento.</p></details></article>
+                <article class="opportunity-card"><div class="opportunity-icon">🌱</div><span class="opportunity-label">PARTICIPACIÓN UNIVERSITARIA</span><h3>Servicio social</h3><p>Identifica programas autorizados y proyectos donde puedas aplicar tus conocimientos y apoyar a la comunidad.</p><details><summary>¿Qué conviene revisar?</summary><p>Elegibilidad, catálogo de programas, horas requeridas, proceso de inscripción y entrega de reportes.</p></details></article>
+                <article class="opportunity-card"><div class="opportunity-icon">🚀</div><span class="opportunity-label">DESARROLLO ACADÉMICO</span><h3>Becas y proyectos</h3><p>Investiga convocatorias, concursos, actividades de investigación, talleres y proyectos estudiantiles.</p><details><summary>¿Qué conviene revisar?</summary><p>Fechas vigentes, criterios de selección, documentos solicitados, beneficios y compromisos de participación.</p></details></article>
+            </div>
+            <p class="notice"><strong>Importante:</strong> esta sección es orientativa y no publica convocatorias verificadas en tiempo real. Confirma fechas, requisitos y disponibilidad con tu facultad o la institución convocante.</p>
+        </section>
+
+        <section class="publish-section" id="publicar">
+            <div class="publish-copy">
+                <span class="eyebrow">COMPARTE CON LA COMUNIDAD</span>
+                <h2>Tu conocimiento también puede ayudar a alguien más.</h2>
+                <p>Publica una descripción y, si lo deseas, adjunta un documento para que otras personas puedan consultarlo.</p>
+                <ul><li>Apuntes y resúmenes</li><li>Guías y ejercicios</li><li>Documentos de apoyo</li></ul>
+            </div>
+            <form id="resourceForm" class="publish-form">
+                <div class="form-heading"><h3>Publicar un recurso</h3><p>Completa los datos del material.</p></div>
+                <label for="resourceTitle">Nombre del recurso</label>
+                <input type="text" id="resourceTitle" maxlength="120" placeholder="Ej. Introducción a Java" required>
+                <label for="resourceType">Tipo de material</label>
+                <select id="resourceType" required>
+                    <option value="">Selecciona una opción</option>
+                    <option value="APUNTES">Apuntes</option>
+                    <option value="GUÍA DE ESTUDIO">Guía de estudio</option>
+                    <option value="RESUMEN">Resumen</option>
+                    <option value="EJERCICIOS">Ejercicios</option>
+                </select>
+                <label for="resourceCareer">Carrera</label>
+                <select id="resourceCareer" required>
+                    <option value="">Selecciona una carrera</option>
+                    <option value="sistemas">Ingeniería en Sistemas</option>
+                    <option value="administracion">Administración</option>
+                    <option value="derecho">Derecho</option>
+                </select>
+                <label for="resourceDescription">Descripción</label>
+                <textarea id="resourceDescription" maxlength="700" placeholder="Describe brevemente el contenido..." required></textarea>
+                <label for="resourceFile">Archivo adjunto <span class="optional">(opcional, máximo 10 MB)</span></label>
+                <input type="file" id="resourceFile" accept=".pdf,.doc,.docx,.ppt,.pptx">
+                <p class="file-help">Formatos permitidos: PDF, DOC, DOCX, PPT y PPTX.</p>
+                <button type="submit" class="button button-primary" id="publishButton">Publicar recurso</button>
+                <p id="publishMessage" class="form-message" aria-live="polite"></p>
+                <p class="form-disclaimer">Publica únicamente materiales que tengas derecho a compartir. No incluyas datos personales ni información privada.</p>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <a class="logo footer-logo" href="#inicio"><span>UV</span> Connect</a>
+        <p>Proyecto académico independiente. No es un sitio oficial ni está afiliado institucionalmente con la Universidad Veracruzana.</p>
+        <p class="copyright">© 2026 UV Connect · Comunidad académica</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="script.js"></script>
+</body>
+</html>
